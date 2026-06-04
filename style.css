@@ -5,12 +5,11 @@ body{
 #container{
     background-color: rgb(237, 161, 75);
     border-radius: 5px;
-    display:grid;
+    display:block;
+    padding: 10px 50px;
 }
 
-#search-area{
-    padding: 16px;
-}
+
 
 #search-area input{
     width: 100%;
@@ -23,13 +22,14 @@ body{
     box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
 }
 
+
 #search-button{
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 100%;
     max-width: 400px;
-    padding: 12px 24px;
+    padding: 10px 14px;
     margin-top: 12px;
     background: linear-gradient(135deg, #ffb347, #ffcc33);
     border: 1px solid #d89a2d;
