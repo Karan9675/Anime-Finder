@@ -72,41 +72,13 @@ async function searchAnime(){
         const anime = data.data.Media;
 
 
-        result.innerHTML = `
-
-        <img 
-        src="${anime.coverImage.large}"
-        alt="${anime.title.romaji}"
-        >
-
-        <h2>
-        ${anime.title.english || anime.title.romaji}
-        </h2>
+        localStorage.setItem(
+            "selectedAnime",
+            JSON.stringify(anime)
+        );
 
 
-        <p>
-        <b>Score:</b>
-        ${anime.averageScore ?? "N/A"}
-        </p>
-
-
-        <p>
-        <b>Episodes:</b>
-        ${anime.episodes ?? "Unknown"}
-        </p>
-
-
-        <p>
-        <b>Status:</b>
-        ${anime.status}
-        </p>
-
-
-        <p>
-        ${anime.description || "No description available"}
-        </p>
-
-        `;
+        window.location.href = "details.html";
 
 
     }

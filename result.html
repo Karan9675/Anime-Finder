@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anime Details</title>
+</head>
+<style>
+    body{
+    min-height:100vh;
+    margin:0;
+    font-family:Poppins,Arial;
+    background:
+    linear-gradient(
+        135deg,
+        #000732,
+        #3d5faf
+    );
+    color:white;
+}
+
+#anime-container{
+    width:85%;
+    margin:50px auto;
+    display:flex;
+    gap:40px;
+    padding:30px;
+    background:
+    rgba(0,0,0,0.4);
+    border-radius:20px;
+}
+/* Left image */
+#image-section img{
+    width:250px;
+    border-radius:15px;
+    box-shadow:
+    0 10px 25px black;
+}
+
+/* Right information */
+#info-section{
+    flex:1;
+}
+
+#anime-title{
+    font-size:40px;
+    color:#ffffff;
+}
+
+#info-section p{
+    line-height:1.7;
+    color:#d8ddff;
+}
+
+@media(max-width:700px){
+    #anime-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+<body>
+<div id="anime-container">
+    <div id="image-section">
+        <img id="anime-image">
+    </div>
+    <div id="info-section">
+        <h1 id="anime-title"></h1>
+        <p id="score"></p>
+        <p id="episodes"></p>
+        <p id="status"></p>
+        <h3>Synopsis</h3>
+        <p id="synopsis"></p>
+    </div>
+</div>
+
+<script src="result.js"></script>
+</body>
+
+</html>
