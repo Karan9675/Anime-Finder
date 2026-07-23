@@ -78,7 +78,7 @@ async function searchAnime(){
         );
 
 
-        window.location.href = "details.html";
+        window.location.href = "result.html";
 
 
     }

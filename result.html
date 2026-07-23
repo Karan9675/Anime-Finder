@@ -4,56 +4,83 @@
     <title>Anime Details</title>
 </head>
 <style>
-    body{
-    min-height:100vh;
-    margin:0;
-    font-family:Poppins,Arial;
+    body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
     background:
     linear-gradient(
         135deg,
-        #000732,
-        #3d5faf
+        rgba(0,7,50,0.9),
+        rgba(61,95,175,0.8)
     );
-    color:white;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
-
-#anime-container{
-    width:85%;
-    margin:50px auto;
-    display:flex;
-    gap:40px;
-    padding:30px;
+/* Full screen anime details section */
+#anime-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+    box-sizing: border-box;
     background:
-    rgba(0,0,0,0.4);
-    border-radius:20px;
+    linear-gradient(
+        135deg,
+        rgba(0,0,0,0.45),
+        rgba(20,30,80,0.4)
+    );
 }
-/* Left image */
-#image-section img{
-    width:250px;
-    border-radius:15px;
+/* Left image section */
+#image-section {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+}
+#image-section img {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 20px;
     box-shadow:
-    0 10px 25px black;
+    0 15px 35px rgba(0,0,0,0.6);
 }
-
 /* Right information */
-#info-section{
-    flex:1;
+#info-section {
+    width: 65%;
 }
-
-#anime-title{
-    font-size:40px;
+#anime-title {
+    font-size: 48px;
+    margin-bottom: 25px;
     color:#ffffff;
 }
-
-#info-section p{
-    line-height:1.7;
-    color:#d8ddff;
+#info-section p {
+    font-size:18px;
+    line-height:1.8;
+    color:#dce4ff;
 }
-
-@media(max-width:700px){
-    #anime-container{
+#info-section h3 {
+    font-size:25px;
+    color:#ffcc66;
+    margin-top:30px;
+}
+/* Mobile view */
+@media(max-width:800px){
+    #anime-container {
         flex-direction:column;
+        padding:30px;
         text-align:center;
+    }
+    #image-section,
+    #info-section {
+        width:100%;
+    }
+    #anime-title {
+        font-size:32px;
     }
 }
 </style>
