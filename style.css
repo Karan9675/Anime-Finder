@@ -1,54 +1,194 @@
-body{
-    background-color: bisque;
-}
+/* Full page background */
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
 
-#container{
-    background-color: rgb(237, 161, 75);
-    border-radius: 5px;
-    display:block;
-    padding: 10px 50px;
-}
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("images/Background image.png");
 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 
-
-#search-area input{
-    width: 100%;
-    max-width: 400px;
-    padding: 10px 14px;
-    border: 1px solid #c9944b;
-    border-radius: 24px;
-    font-size: 16px;
-    outline: none;
-    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
-}
-
-
-#search-button{
-    display: inline-flex;
-    align-items: center;
+    display: flex;
     justify-content: center;
-    width: 100%;
-    max-width: 400px;
-    padding: 10px 14px;
-    margin-top: 12px;
-    background: linear-gradient(135deg, #ffb347, #ffcc33);
-    border: 1px solid #d89a2d;
-    border-radius: 28px;
-    color: #3e2300;
+    align-items: center;
+}
+
+
+/* Main container */
+#container {
+    width: 90%;
+    max-width: 500px;
+
+    background: linear-gradient(
+        135deg,
+        #3d5faf,
+        #000732
+    );
+
+    border-radius: 20px;
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.25);
+
+    backdrop-filter: blur(8px);
+    
+}
+
+
+/* Heading */
+h1 {
+    color: rgb(179, 180, 203);
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+
+/* Search area */
+#search-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Input box */
+#search-area input {
+    width: 90%;
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 30px;
+
     font-size: 16px;
-    font-weight: 600;
+
+    background: #fff8ee;
+
+    box-shadow:
+        inset 0 2px 5px rgba(0,0,0,0.12);
+
+    outline: none;
+}
+
+
+#search-area input:focus {
+    border: 2px solid #e69b3a;
+}
+
+
+/* Search button */
+#search-button {
+
+    width: 95%;
+    margin-top: 15px;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 30px;
+
+    background:
+        linear-gradient(135deg,#ffffff,#283366);
+
+    color: #4a2600;
+
+    font-size: 17px;
+    font-weight: bold;
+
     cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.2);
+
+    transition: 0.5s;
 }
 
-#search-button:hover{
-    transform: translateY(-1px);
-    background: linear-gradient(135deg, #ffcc66, #ffd966);
-    box-shadow: 0 6px 14px rgba(0,0,0,0.16);
+
+#search-button:hover {
+
+    transform: scale(1.03);
+
+    background:
+        linear-gradient(135deg,#283366,#ffffff);
 }
 
-#search-button:active{
-    transform: translateY(0);
-    box-shadow: 0 3px 8px rgba(0,0,0,0.14);
+
+/* Anime response card */
+#anime-result {
+
+    margin-top: 25px;
+
+    background: rgba(255,255,255,0.85);
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    text-align: left;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+}
+
+
+/* Anime image */
+#anime-result img {
+
+    width: 150px;
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: 0 auto 15px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.25);
+}
+
+
+/* Anime title */
+#anime-result h2 {
+
+    text-align: center;
+
+    color:#8b4513;
+
+    margin-bottom:10px;
+}
+
+
+/* Description text */
+#anime-result p {
+
+    color:#4a3219;
+
+    line-height:1.6;
+
+    font-size:15px;
+}
+
+
+/* Responsive design */
+@media(max-width:600px){
+
+    #container{
+        width:85%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
 }
